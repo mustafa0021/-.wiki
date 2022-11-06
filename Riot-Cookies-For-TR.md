@@ -16,13 +16,13 @@ Sonra:
 2. Ağ penceresinin açılmasıyla o sekmede şu bağlantıyı açın. `https://auth.riotgames.com/`
 3. Ağ penceresinde `auth.riotgames.com` isimli yeni bir ağ yönlendirme isteği görünmelidir, ona tıklayın.
 
-<img src="https://user-images.githubusercontent.com/20621396/134549149-058975d4-5680-42ff-b282-fe6c0f349c5c.png" alt="valorant demo" width="700"/>
+<img src="https://user-images.githubusercontent.com/117569303/200164649-abc81818-e736-4b26-819e-1962c61a76e0.png" alt="valorant demo" width="700"/>
 
 <br></br>
 
 4. Açılan yeni pencerede, `Request Headers` paragrafını görene kadar en aşağıya kaydırın ve `cookie` yazısını görmeye çalışın.
 
-<img src="https://user-images.githubusercontent.com/20621396/134550706-76d1b5a0-ed45-454f-9f4c-e0740a4c6a27.png" alt="valorant demo" width="1000"/>
+<img src="https://user-images.githubusercontent.com/117569303/200164630-ced234c7-3221-42f3-8509-0c4725e7ab41.png" alt="valorant demo" width="1000"/>
 
 <br></br>
 

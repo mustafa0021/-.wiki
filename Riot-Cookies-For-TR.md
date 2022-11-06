@@ -12,7 +12,7 @@ Bu rehber Google Chrome içindir, ancak DEVTOOLS'u olan herhangi bir tarayıcıd
 
 Sonra:
 
-1. Yeni bir sekme açıp DEVTOOLS'u açmak için `F12` tuşuna (ya da `Ctrl+Shift+I` /`⌥⌘I` ) basın ve sağ üstteki `Ağ` kısmına gidin.
+1. DEVTOOLS'u açmak için yeni bir sekme açıp `F12` tuşuna (ya da `Ctrl+Shift+I` /`⌥⌘I` ) basın ve sağ üstteki `Ağ` kısmına gidin.
 2. Ağ penceresinin açılmasıyla o sekmede şu bağlantıyı açın. `https://auth.riotgames.com/`
 3. Ağ penceresinde `auth.riotgames.com` isimli yeni bir ağ yönlendirme isteği görünmelidir, ona tıklayın.
 

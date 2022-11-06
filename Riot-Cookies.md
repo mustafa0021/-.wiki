@@ -6,7 +6,7 @@ That being said, your cookies can still be used to log into your account just li
 
 Overall, be careful what you do with them.
 
-## How to get your Riot cookies
+## How to get
 
 This guide uses Chrome, but should work on any browser that has some form of devtools (except Firefox, because it doesn't show your whole cookies if they are too long).
 
